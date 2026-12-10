@@ -1,0 +1,7 @@
+---
+---
+Contact: mailto:foreman-security@googlegroups.com
+Expires: {{ site.time | date: "%s" | plus: 31536000 | date: "%Y-%m-%dT%H:%M:%S%:z" }}
+Policy: https://theforeman.org/security.html#reporting-a-security-vulnerability
+Canonical: https://theforeman.org/.well-known/security.txt
+Preferred-Languages: en
