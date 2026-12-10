@@ -3,13 +3,48 @@ layout: security
 title: Security
 ---
 
-## Security process
+## Security Policy
 
-We take security issues seriously and welcome responsible disclosure from researchers discovering vulnerabilities in Foreman. Please email [foreman-security@googlegroups.com](mailto:foreman-security@googlegroups.com) (a private address for the security team) with all reports. Please do not copy Red Hat Product Security (secalert) on your report; the Foreman security team will share relevant information with them as needed. If you notice the security issue is related to a particular plugin, please mention the plugin within the body of the email to help us route the issue to the most authoritative source.
+### Reporting a security vulnerability
 
-We will endeavour to resolve high severity issues in the current stable release and lower severity issues in the next major release. Announcements of security issues will be made on this page and in the [Release Announcements category of our community forums](https://community.theforeman.org/c/release-announcements/8) when a release containing a fix is available to end users. If you would like to be credited, please let us know when you report the issue.
+The Foreman project takes security issues seriously and welcomes responsible disclosure from researchers discovering vulnerabilities in Foreman. Please report suspected vulnerabilities by email to [foreman-security@googlegroups.com](mailto:foreman-security@googlegroups.com).
+This is a private address for the Foreman security team. Please do not copy Red Hat Product Security (secalert) on your report; the Foreman security team will share relevant information with them as needed.
+Please do not report vulnerabilities through public issues, pull requests, forums, or social media.
 
-The policy of the project is to treat all newly reported issues as private, and after evaluation, low to medium severity issues will be made public while high severity issues will be fixed under an embargo.  Typically the project supports only one major (x.y) release at a time, though high severity issues may also be fixed in the previous release if it was only recently superseded.
+If the issue relates to a particular plugin, mention the plugin in the email so the report can be routed to the most authoritative source.
+
+The Foreman project treats newly reported issues as private while they are evaluated.
+Please allow the security team to assess and coordinate a fix before sharing the details publicly.
+
+### What to include
+
+To help the team assess and reproduce the issue, include as much of the following as you can:
+
+- **Title:** A concise summary of the vulnerability.
+- **Impacted project or component:** Include a link or identify the Foreman component or plugin involved.
+- **Reporter details:** Your name or handle and affiliation, if you would like to be credited.
+- **Vulnerability description:** Technical details and the potential impact.
+- **Affected versions:** Known affected versions and, if known, the first fixed version.
+- **Reproduction steps:** A minimal example or steps to reproduce the issue.
+- **Impact assessment:** Any known prerequisites, exploit scenarios, or severity considerations.
+- **Suggested fix:** A proposed remediation, if you have one.
+- **Disclosure status:** Whether the issue has been shared elsewhere or published, and any plans for disclosure.
+
+### Response and disclosure
+
+The Foreman team will endeavour to resolve high-severity issues in the current stable release and lower-severity issues in the next release.
+The project does not publish a guaranteed response time.
+
+After evaluation, low- and medium-severity issues may be made public.
+High-severity issues are handled under an embargo while a fix is prepared.
+When a release containing a fix is available to users, the issue will be announced on the [Foreman security page](https://theforeman.org/security.html) and in the **Release Announcements** category of the Foreman community forums.
+If you would like to be credited, please let us know when you report the issue.
+
+### Supported releases and backports
+
+The Foreman project supports two releases at a time: N and N-1.
+High-severity issues may also be fixed in the previous release if it was only recently superseded.
+Security fixes for unsupported releases are not guaranteed.
 
 ## Security advisories
 
