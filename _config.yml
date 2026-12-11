@@ -1,4 +1,5 @@
 exclude: [Gemfile, Gemfile.lock, Procfile, vendor, gems, README.md]
+include: [".well-known"]
 
 sitename:  Foreman
 tagline: Foreman is a complete lifecycle management tool for physical and virtual servers.

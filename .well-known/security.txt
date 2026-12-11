@@ -1,0 +1,5 @@
+Contact: mailto:foreman-security@googlegroups.com
+Expires: 2029-06-05T23:59:59Z
+Policy: https://theforeman.org/security.html#reporting-a-security-vulnerability
+Canonical: https://theforeman.org/.well-known/security.txt
+Preferred-Languages: en
