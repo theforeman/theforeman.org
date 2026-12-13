@@ -33,7 +33,7 @@ Run the container:
 podman run --rm -v "$(pwd)":/srv/jekyll:Z -p 4000:4000 theforeman-org
 ```
 
-Navigate to http://localhost:4000
+Navigate to http://127.0.0.1:4000
 
 **Note:** Replace `podman` with `docker` if using Docker.
 
