@@ -30,6 +30,8 @@ To help the team assess and reproduce the issue, include as much of the followin
 - **Suggested fix:** A proposed remediation, if you have one.
 - **Disclosure status:** Whether the issue has been shared elsewhere or published, and any plans for disclosure.
 
+A working reproducer attached as a separate file (e.g., a shell script) is preferred.
+
 ### Response and disclosure
 
 The Foreman team will endeavour to resolve high-severity issues in the current stable release and lower-severity issues in the next release.
@@ -38,7 +40,7 @@ The project does not publish a guaranteed response time.
 After evaluation, low- and medium-severity issues may be made public.
 High-severity issues are handled under an embargo while a fix is prepared.
 When a release containing a fix is available to users, the issue will be announced on the [Foreman security page](https://theforeman.org/security.html) and in the **Release Announcements** category of the Foreman community forums.
-If you would like to be credited, please let us know when you report the issue.
+If you would like to be credited, make sure to fill in the *Reporter details* section and state exactly how you would like to be credited (e.g., with your name, nickname, or organization).
 
 ### Supported releases and backports
 
