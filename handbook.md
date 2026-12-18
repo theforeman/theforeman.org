@@ -116,7 +116,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Keep in mind models need to be filtered through the scope `authorized`.
 * For expected application errors, raise `Foreman::Exception` with a literal gettext template and pass dynamic values as formatting parameters.
 * Extract common validators to a validator class reused by different models.
-* View templates use `%>` instead of `-%>`
 * Make sure Mixins use `ActiveSupport::Concern` fully, with no class_eval, InstanceMethods etc.
 * New fields in your model must be documented in the latest version of the API if it exists.
 * Ensure Apipie documentation is correct, required fields, names of parameters and HTTP methods.
