@@ -113,7 +113,6 @@ changes to the API were not necessary.
 We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) and the [Rails Style Guide](https://github.com/bbatsov/rails-style-guide). We use Rubocop (in Jenkins) to enforce most of these rules. New projects such as plugins should enforce all Rubocop rules and disabling them should be done under a very specific circumstances.
 
 #### Do
-* Use ```blank?``` over ```empty?``` for strings.
 * Keep in mind models need to be filtered through the scope `authorized`.
 * If you feel like you are nearly copy pasting code, please refactor.
 * Raise exceptions of the type `Foreman::Exception`
