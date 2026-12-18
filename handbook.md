@@ -126,7 +126,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Virtual fields must have the option ```:only_explicit``` when added to scoped search.
 * Catch only expected exceptions, and use `Foreman::WrappedException` when translating them into a Foreman error.
 * Include unit tests for public methods in models, helpers or concerns, tested in isolation.
-* Include functional tests for public methods in controllers
 * All new APIs, or additional model attributes have apipie documentation and are in API views
 * API functional tests have a valid test first, followed by invalid tests
 * Pass block to logger.debug to lazily evaluate expensive debug statements
