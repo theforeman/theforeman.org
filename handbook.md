@@ -113,40 +113,23 @@ changes to the API were not necessary.
 We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) and the [Rails Style Guide](https://github.com/bbatsov/rails-style-guide). We use Rubocop (in Jenkins) to enforce most of these rules. New projects such as plugins should enforce all Rubocop rules and disabling them should be done under a very specific circumstances.
 
 #### Do
-* Use ```blank?``` over ```empty?``` for strings.
 * Keep in mind models need to be filtered through the scope `authorized`.
-* If you feel like you are nearly copy pasting code, please refactor.
-* Raise exceptions of the type `Foreman::Exception`
-* Ensure your migrations can be reversed properly.
-* Use Rails 3+ validators syntax, e.g: ```validates :name, :uniqueness => true, :presence => true```
+* For expected application errors, raise `Foreman::Exception` with a literal gettext template and pass dynamic values as formatting parameters.
 * Extract common validators to a validator class reused by different models.
-* View templates must have an ```.html.erb``` extension.
-* View templates use `%>` instead of `-%>`
-* Make sure Mixins use `ActiveSupport::Concern` fully, with no class_eval, InstanceMethods etc.
-* New fields in your model must be documented in the latest version of the API if it exists.
+* Use `ActiveSupport::Concern` for mixins with dependencies or class methods, and avoid legacy `InstanceMethods` wrappers.
 * Ensure Apipie documentation is correct, required fields, names of parameters and HTTP methods.
 * Add appropriate permissions for non-admin users and test your routes with them.
 * Set ```:mark_translated: true``` in ```config/settings.yaml``` to spot missing string i18n extractions.
-* Concerns and new classes are added to app/, not lib/.
+* Put Rails application concerns and classes under `app/`; reserve `lib/` for code intended to be loaded as a library.
 * Favor ```.present?``` over ```.nil?```. Only use the latter if you are truly checking for nil, which is uncommon.
 * If adding new model attributes, use scoped search definitions where appropriate.
 * Virtual fields must have the option ```:only_explicit``` when added to scoped search.
-* Only catch exceptions that are expected. Wrap them in `Foreman::WrappedException`
-* When you need to catch a `Foreman::Exception` make sure the ERF code is displayed to the user. Update the [Error Codes wiki](http://projects.theforeman.org/projects/foreman/wiki/ErrorCodes) with possible fixes for the ERF code.
+* Catch only expected exceptions, and use `Foreman::WrappedException` when translating them into a Foreman error.
 * Include unit tests for public methods in models, helpers or concerns, tested in isolation.
-* Include functional tests for public methods in controllers
-* All new APIs, or additional model attributes have apipie documentation and are in API views
-* API functional tests have a valid test first, followed by invalid tests
-* Pass block to logger.debug to lazily evaluate expensive debug statements
-* No new "stylesheet" tags are added to views, they're already in app.css
+* Document new API endpoints and API-exposed model attributes in Apipie and the API views.
 * Deprecations use Foreman::Deprecation with a deadline of latest stable + three
-* Use ```:success, :not_authorized, etc...```, instead of actual HTTP status codes.
 
 #### Don't
-* Use ```.to_sym```, ```.send```, ```eval``` or other reflection on untrusted inputs.
-* Catch unexpected exceptions, or `Foreman::Exception`.
-* Use single character variable names or abbreviations. The keyboard erosion you might save by doing that is not worth it.
-* Squash exceptions
 
 ### JavaScript
 We are supporting and encouraging the use of ES2015. (For more information see [Learn ES2015](http://babeljs.io/docs/learn-es2015/).) For browser compatibility, we use Babel to transform the code to es5.
@@ -183,7 +166,6 @@ We use MiniTest::Unit syntax.
 
 * Use ```test 'description' do``` instead of ```def test_description```
 * Use custom assertions for variable status checks, e.g: ```assert_empty variable``` instead of ```assert variable.empty?```. These assertions produce errors that are easier to read.
-* Use ```:success, :not_authorized, etc...```, instead of actual HTTP status codes.
 * Favor FactoryGirl over fixtures. Only use fixtures when the object is created very often throughout the test suite.
 * When using FactoryGirl, do not use ```create``` unless necessary, and use ```build``` instead. The former will save the object to the database (slow), the latter keeps the object in memory (faster and garbage collectible)
 * If your tests are repeating code except for a couple of changes, wrap it in a `context` block, or write a helper that takes in the changes through arguments and generates the tests.
