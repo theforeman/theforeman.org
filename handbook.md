@@ -114,7 +114,7 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 
 #### Do
 * Keep in mind models need to be filtered through the scope `authorized`.
-* Raise exceptions of the type `Foreman::Exception`
+* For expected application errors, raise `Foreman::Exception` with a literal gettext template and pass dynamic values as formatting parameters.
 * Ensure your migrations can be reversed properly.
 * Use Rails 3+ validators syntax, e.g: ```validates :name, :uniqueness => true, :presence => true```
 * Extract common validators to a validator class reused by different models.
