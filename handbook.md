@@ -128,7 +128,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Include unit tests for public methods in models, helpers or concerns, tested in isolation.
 * Document new API endpoints and API-exposed model attributes in Apipie and the API views.
 * Deprecations use Foreman::Deprecation with a deadline of latest stable + three
-* Use ```:success, :not_authorized, etc...```, instead of actual HTTP status codes.
 
 #### Don't
 * Use ```.to_sym```, ```.send```, ```eval``` or other reflection on untrusted inputs.
