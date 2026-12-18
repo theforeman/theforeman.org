@@ -170,7 +170,6 @@ We use MiniTest::Unit syntax.
 
 * Use ```test 'description' do``` instead of ```def test_description```
 * Use custom assertions for variable status checks, e.g: ```assert_empty variable``` instead of ```assert variable.empty?```. These assertions produce errors that are easier to read.
-* Use ```:success, :not_authorized, etc...```, instead of actual HTTP status codes.
 * Favor FactoryGirl over fixtures. Only use fixtures when the object is created very often throughout the test suite.
 * When using FactoryGirl, do not use ```create``` unless necessary, and use ```build``` instead. The former will save the object to the database (slow), the latter keeps the object in memory (faster and garbage collectible)
 * If your tests are repeating code except for a couple of changes, wrap it in a `context` block, or write a helper that takes in the changes through arguments and generates the tests.
