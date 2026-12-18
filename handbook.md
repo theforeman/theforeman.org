@@ -130,7 +130,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Deprecations use Foreman::Deprecation with a deadline of latest stable + three
 
 #### Don't
-* Use ```.to_sym```, ```.send```, ```eval``` or other reflection on untrusted inputs.
 * Catch unexpected exceptions, or `Foreman::Exception`.
 * Use single character variable names or abbreviations. The keyboard erosion you might save by doing that is not worth it.
 * Squash exceptions
