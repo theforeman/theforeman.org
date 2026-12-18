@@ -114,7 +114,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 
 #### Do
 * Keep in mind models need to be filtered through the scope `authorized`.
-* If you feel like you are nearly copy pasting code, please refactor.
 * Raise exceptions of the type `Foreman::Exception`
 * Ensure your migrations can be reversed properly.
 * Use Rails 3+ validators syntax, e.g: ```validates :name, :uniqueness => true, :presence => true```
