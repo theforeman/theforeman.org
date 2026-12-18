@@ -125,7 +125,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * If adding new model attributes, use scoped search definitions where appropriate.
 * Virtual fields must have the option ```:only_explicit``` when added to scoped search.
 * Catch only expected exceptions, and use `Foreman::WrappedException` when translating them into a Foreman error.
-* When you need to catch a `Foreman::Exception` make sure the ERF code is displayed to the user. Update the [Error Codes wiki](http://projects.theforeman.org/projects/foreman/wiki/ErrorCodes) with possible fixes for the ERF code.
 * Include unit tests for public methods in models, helpers or concerns, tested in isolation.
 * Include functional tests for public methods in controllers
 * All new APIs, or additional model attributes have apipie documentation and are in API views
