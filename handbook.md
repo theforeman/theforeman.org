@@ -117,7 +117,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * For expected application errors, raise `Foreman::Exception` with a literal gettext template and pass dynamic values as formatting parameters.
 * Extract common validators to a validator class reused by different models.
 * Use `ActiveSupport::Concern` for mixins with dependencies or class methods, and avoid legacy `InstanceMethods` wrappers.
-* New fields in your model must be documented in the latest version of the API if it exists.
 * Ensure Apipie documentation is correct, required fields, names of parameters and HTTP methods.
 * Add appropriate permissions for non-admin users and test your routes with them.
 * Set ```:mark_translated: true``` in ```config/settings.yaml``` to spot missing string i18n extractions.
