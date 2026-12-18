@@ -130,7 +130,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Deprecations use Foreman::Deprecation with a deadline of latest stable + three
 
 #### Don't
-* Squash exceptions
 
 ### JavaScript
 We are supporting and encouraging the use of ES2015. (For more information see [Learn ES2015](http://babeljs.io/docs/learn-es2015/).) For browser compatibility, we use Babel to transform the code to es5.
