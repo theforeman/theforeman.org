@@ -120,7 +120,7 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Ensure Apipie documentation is correct, required fields, names of parameters and HTTP methods.
 * Add appropriate permissions for non-admin users and test your routes with them.
 * Set ```:mark_translated: true``` in ```config/settings.yaml``` to spot missing string i18n extractions.
-* Concerns and new classes are added to app/, not lib/.
+* Put Rails application concerns and classes under `app/`; reserve `lib/` for code intended to be loaded as a library.
 * Favor ```.present?``` over ```.nil?```. Only use the latter if you are truly checking for nil, which is uncommon.
 * If adding new model attributes, use scoped search definitions where appropriate.
 * Virtual fields must have the option ```:only_explicit``` when added to scoped search.
