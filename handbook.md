@@ -127,7 +127,6 @@ We follow the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) an
 * Catch only expected exceptions, and use `Foreman::WrappedException` when translating them into a Foreman error.
 * Include unit tests for public methods in models, helpers or concerns, tested in isolation.
 * Document new API endpoints and API-exposed model attributes in Apipie and the API views.
-* API functional tests have a valid test first, followed by invalid tests
 * Pass block to logger.debug to lazily evaluate expensive debug statements
 * No new "stylesheet" tags are added to views, they're already in app.css
 * Deprecations use Foreman::Deprecation with a deadline of latest stable + three
