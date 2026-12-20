@@ -51,7 +51,7 @@ This example builds upon some pre-requisites:
     Sign-on 7.2 (a downstream productized version of Keycloak) on top of RHEL 7.4.
 
 In the Foreman system we are going to use the
-[mod\_auth\_mellon](https://www.keycloak.org/docs/latest/securing_apps/index.html#_mod_auth_mellon)
+[mod\_auth\_mellon](https://www.keycloak.org/securing-apps/overview)
 Apache module, and we'll configure it with the help of the
 [keycloak-httpd-client-install tool](https://github.com/jdennis/keycloak-httpd-client-install)
 ([man](https://www.mankier.com/8/keycloak-httpd-client-install)). The tool will
