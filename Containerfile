@@ -1,7 +1,7 @@
 FROM docker.io/library/ruby:3.4-alpine
 WORKDIR /srv/jekyll
 
-RUN apk add --no-cache build-base
+RUN apk add --no-cache build-base openssl-dev pkgconf
 
 COPY Gemfile ./
 RUN bundle install
